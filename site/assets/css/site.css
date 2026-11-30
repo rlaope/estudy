@@ -176,12 +176,12 @@ h4, h5, h6 { font-size: 17px; }
 
 /* ---------- 홈: 프로필(이름 · 역할) → 카테고리별 한 줄 리스트 ---------- */
 .profile { text-align: center; margin: var(--space-6) 0 0; }
+.avatar-link { display: block; width: fit-content; margin: 0 auto var(--space-3); }
 .avatar {
   width: 96px;
   height: 96px;
   border-radius: 50%;
   display: block;
-  margin: 0 auto var(--space-3);
 }
 .profile { margin-bottom: var(--space-6); }
 .profile-name { margin: 0; font-size: 36px; }
@@ -289,7 +289,7 @@ h4, h5, h6 { font-size: 17px; }
   flex-wrap: wrap;
   justify-content: space-between;
   gap: var(--space-4);
-  margin-top: var(--space-5);
+  margin-top: calc(var(--space-5) * 1.2);
   font-size: 15px;
 }
 .pager a { flex: none; max-width: 100%; text-decoration: none; }

@@ -78,7 +78,9 @@
 
 <main id="main" class="main">
   <div class="profile">
-    <img class="avatar" src="{{ site.Params.avatarURL | default "https://github.com/rlaope.png" }}" alt="" width="96" height="96" loading="lazy">
+    <a class="avatar-link" href="https://github.com/rlaope" aria-label="rlaope {{ partial "t.html" "githubProfile" }}">
+      <img class="avatar" src="{{ site.Params.avatarURL | default "https://github.com/rlaope.png" }}" alt="" width="96" height="96" loading="lazy">
+    </a>
     <h1 class="profile-name">{{ site.Params.authorName | default "rlaope" }}</h1>
     <p class="profile-role">{{ site.Params.authorRole | default "SWE & Researcher" }}</p>
   </div>
