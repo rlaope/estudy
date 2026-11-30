@@ -216,14 +216,13 @@ h4, h5, h6 { font-size: 17px; }
 
 /* ---------- 노트 ---------- */
 .main { min-width: 0; }
-.article-header { margin-bottom: var(--space-5); }
+.article-header { margin-bottom: calc(var(--space-6) * 2); }
 .crumbs { font-size: 15px; color: var(--muted); margin: 0 0 var(--space-2); }
 .crumbs a { color: var(--muted); }
 .crumbs .sep { padding: 0 4px; color: var(--faint); }
 .crumbs .cur { color: var(--faint); }
 .article-title { margin: var(--space-2) 0 var(--space-2); font-size: 36px; }
-.meta { font-size: 15px; color: var(--muted); margin: 0; }
-.meta .sep { padding: 0 6px; color: var(--faint); }
+.article-header > .article-title { margin-bottom: 0; }
 
 .prose { max-width: 100%; }
 .prose > :first-child { margin-top: 0; }

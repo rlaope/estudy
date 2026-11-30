@@ -8,10 +8,6 @@
         {{- range .Ancestors.Reverse }}{{ if not .IsHome }}<span class="sep">/</span><a href="{{ .RelPermalink }}">{{ partial "secname.html" . }}</a>{{ end }}{{ end -}}
       </nav>
       <h1 class="article-title">{{ $title }}</h1>
-      <p class="meta">
-        <span>{{ .WordCount | lang.FormatNumberCustom 0 }} 단어</span><span class="sep">·</span><span>{{ .ReadingTime }} 분</span>
-        {{- with .File }}<span class="sep">·</span><a href="{{ site.Params.repoURL }}/blob/{{ site.Params.repoBranch }}/{{ if ne .Path "README.md" }}{{ with site.Params.contentPrefix }}{{ . }}/{{ end }}{{ end }}{{ .Path }}" rel="noopener">원문(.md)</a>{{ end }}
-      </p>
     </header>
     <div class="prose">
       {{- /* 노트가 이미 가진 첫 H1 은 제목으로 보여주므로 본문에서 제거 */ -}}
