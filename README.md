@@ -999,6 +999,7 @@
 - [SIFT, SURF](http://github.com/rlaope/estudy/blob/master/brains/AI/sift.md)
 - [에이전트의 Adaptive Retrival](http://github.com/rlaope/estudy/blob/master/brains/AI/adaptive_retrival.md)
 - [GDN(Gated DeltaNet)](http://github.com/rlaope/estudy/blob/master/brains/AI/gdn.md)
+- [K-Fold 교차검증과 앙상블](http://github.com/rlaope/estudy/blob/master/brains/AI/kfold.md)
 
 ----
 
