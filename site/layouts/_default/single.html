@@ -19,9 +19,6 @@
       {{- $c = replaceRE `</table>` `</table></div>` $c -}}
       {{ $c | safeHTML }}
     </div>
-    <footer class="article-footer">
-      {{- with .File }}<span><code>{{ .Path }}</code></span>{{ end }}
-    </footer>
     {{- $sec := .FirstSection -}}
     {{- $pages := $sec.RegularPagesRecursive.ByTitle -}}
     {{- $prev := "" }}{{ $next := "" }}{{ $found := false -}}
@@ -32,8 +29,14 @@
     {{- end -}}
     {{- if or $prev $next -}}
     <nav class="pager" aria-label="{{ partial "t.html" "pager" }}">
-      {{ with $prev }}<a class="prev" href="{{ .RelPermalink }}" rel="prev"><span class="dir">{{ partial "t.html" "prev" }}</span>{{ partial "title.html" . }}</a>{{ end }}
-      {{ with $next }}<a class="next" href="{{ .RelPermalink }}" rel="next"><span class="dir">{{ partial "t.html" "next" }}</span>{{ partial "title.html" . }}</a>{{ end }}
+      {{- with $prev -}}
+        {{- $pageTitle := partial "title.html" . -}}
+        <a class="prev" href="{{ .RelPermalink }}" rel="prev" title="{{ $pageTitle }}"><span class="dir">{{ partial "t.html" "prev" }}</span><span class="pager-title">{{ $pageTitle }}</span></a>
+      {{- end -}}
+      {{- with $next -}}
+        {{- $pageTitle := partial "title.html" . -}}
+        <a class="next" href="{{ .RelPermalink }}" rel="next" title="{{ $pageTitle }}"><span class="dir">{{ partial "t.html" "next" }}</span><span class="pager-title">{{ $pageTitle }}</span></a>
+      {{- end -}}
     </nav>
     {{- end -}}
   </article>

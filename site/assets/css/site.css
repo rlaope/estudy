@@ -1,7 +1,7 @@
 /* ==========================================================================
    estudy — 미니멀 셸 (참조: blog.magical.dev)
    원칙: mono 우선 / 16px · line-height 1.4 / 흰 배경 · 검정 텍스트 /
-        640px 중앙 단일 컬럼 / 장식 없음(그림자·그라디언트·radius 없음)
+        768px 중앙 단일 컬럼 / 장식 없음(그림자·그라디언트·radius 없음)
    ========================================================================== */
 
 :root {
@@ -12,7 +12,7 @@
 
   --size: 17px;
   --leading: 1.45;
-  --measure: 640px;
+  --measure: 768px;
 
   --bg: #ffffff;
   --fg: #000000;
@@ -113,7 +113,7 @@ body {
 }
 
 .site {
-  max-width: calc(var(--measure) + 32px);
+  max-width: calc(var(--measure) + var(--space-4) * 2);
   margin: 0 auto;
   padding: var(--space-3) var(--space-4) var(--space-6);
 }
@@ -134,22 +134,28 @@ h4, h5, h6 { font-size: 17px; }
 /* ---------- 헤더: 브랜드 + 우상단 코너 아이콘 ---------- */
 .site-header {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: var(--space-3);
   padding: var(--space-2) 0 var(--space-4);
 }
-/* 넓은 화면: 브랜드와 유틸 버튼 사이 거리를 약 10% 더 벌린다(본문 컬럼은 그대로). */
-@media (min-width: 760px) {
-  .site-header { margin-left: -32px; margin-right: -32px; }
-}
-.brand { font-weight: 700; }
-.brand a { color: inherit; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; }
+.brand { flex: none; font-weight: 700; white-space: nowrap; }
+.brand a { color: inherit; text-decoration: none; display: flex; align-items: center; gap: var(--space-2); }
 .brand-logo { width: 28px; height: 28px; display: block; }
 .brand a:hover { text-decoration: underline; }
-.corner { display: flex; align-items: center; gap: var(--space-2); }
+.corner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--space-2);
+  max-width: 100%;
+  margin-inline-start: auto;
+}
 .icon-btn {
   display: inline-flex;
+  flex: none;
   align-items: center;
   justify-content: center;
   width: 34px;
@@ -185,11 +191,24 @@ h4, h5, h6 { font-size: 17px; }
 .home-layout { max-width: var(--measure); margin: 0 auto; }
 
 /* 헤더 언어 전환: 현재 언어는 굵게, 반대 언어는 링크 */
-.lang-switch { display: inline-flex; gap: 4px; align-items: center; font-size: 13px; color: var(--faint); }
+.lang-switch {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: var(--space-1);
+  margin-inline-end: var(--space-2);
+  font-size: 13px;
+  color: var(--faint);
+  white-space: nowrap;
+}
 .lang-switch a { color: var(--muted); text-decoration: none; display: inline-flex; align-items: center; min-height: 28px; padding: 0 4px; margin: 0 -4px; }
 .lang-switch a:hover { color: var(--fg); text-decoration: underline; }
 .lang-switch .on { color: var(--fg); font-weight: 700; }
 .lang-switch .sep { opacity: 0.45; }
+@media (max-width: 480px) {
+  .corner { gap: var(--space-1); }
+  .lang-switch { margin-inline-end: 0; }
+}
 
 .index-groups { margin: 0; }
 .index-group { margin: 0 0 calc((var(--space-5) + 4px) * 1.15); } /* 그룹 사이 28px → +15% */
@@ -265,27 +284,22 @@ h4, h5, h6 { font-size: 17px; }
 .katex-display { overflow-x: auto; overflow-y: hidden; padding: var(--space-1) 0; }
 .prose .math-error { color: #b00020; }
 
-.article-footer { margin-top: var(--space-6); font-size: 14px; color: var(--muted); }
-.pager { display: flex; justify-content: space-between; gap: var(--space-4); margin-top: var(--space-5); font-size: 15px; }
-.pager a { max-width: 48%; text-decoration: none; }
+.pager {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--space-4);
+  margin-top: var(--space-5);
+  font-size: 15px;
+}
+.pager a { flex: none; max-width: 100%; text-decoration: none; }
 .pager a:hover { text-decoration: underline; }
 .pager .dir { display: block; color: var(--faint); }
+.pager-title { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .pager .next { text-align: right; margin-left: auto; }
 
 /* ---------- 섹션 인덱스 페이지 ---------- */
 .index-header { margin-bottom: var(--space-5); }
-
-/* ---------- 푸터 ---------- */
-.site-footer {
-  margin-top: var(--space-6);
-  padding-top: var(--space-3);
-  font-size: 15px;
-  color: var(--muted);
-  display: flex;
-  justify-content: space-between;
-  gap: var(--space-3);
-  flex-wrap: wrap;
-}
 
 /* ---------- 유틸 ---------- */
 .skip-link {
