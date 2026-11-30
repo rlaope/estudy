@@ -998,6 +998,7 @@ Some content might not be helpful to you, but I hope some might become a turning
 - [SIFT, SURF](http://github.com/rlaope/estudy/blob/master/brains/AI/sift.md)
 - [Adaptive Retrieval for Agents](http://github.com/rlaope/estudy/blob/master/brains/AI/adaptive_retrival.md)
 - [GDN(Gated DeltaNet)](http://github.com/rlaope/estudy/blob/master/brains/AI/gdn.md)
+- [K-Fold Cross-Validation and Ensemble](http://github.com/rlaope/estudy/blob/master/brains/AI/kfold.md)
 
 ----
 

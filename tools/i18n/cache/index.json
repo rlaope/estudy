@@ -179,6 +179,14 @@
   "src": "4093d14a7367d921",
   "usage": 21125
  },
+ "AI/kfold.md": {
+  "at": "2026-11-30T10:32:42Z",
+  "bad": [],
+  "dst": "a9bed66a758aa9b8",
+  "model": "google/gemini-2.5-flash",
+  "src": "0f6ef6d74eb05e53",
+  "usage": 17665
+ },
  "AI/llm.md": {
   "at": "2026-09-17T10:07:34Z",
   "bad": [],
