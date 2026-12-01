@@ -994,6 +994,7 @@ Some content might not be helpful to you, but I hope some might become a turning
 - [QWEN Model Analysis](http://github.com/rlaope/estudy/blob/master/brains/AI/ow/qwen_deepdive.md)
 - [Kimi Model Analysis](http://github.com/rlaope/estudy/blob/master/brains/AI/ow/kimi_deepdive.md)
 - [GLM-5.3 Analysis](http://github.com/rlaope/estudy/blob/master/brains/AI/ow/glm53.md)
+- [GLM-5.4: Loop Transformer 구조 예측해보기](http://github.com/rlaope/estudy/blob/master/brains/AI/ow/glm54.md)
 - [DeepSeek V4.1 Flash Archaeology](http://github.com/rlaope/estudy/blob/master/brains/AI/deepseek41.md)
 - [SIFT, SURF](http://github.com/rlaope/estudy/blob/master/brains/AI/sift.md)
 - [Adaptive Retrieval for Agents](http://github.com/rlaope/estudy/blob/master/brains/AI/adaptive_retrival.md)
