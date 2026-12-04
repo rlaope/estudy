@@ -972,6 +972,7 @@
 - [Qwen](http://github.com/rlaope/estudy/blob/master/brains/AI/ow/qwen.md)
 - [GLM](http://github.com/rlaope/estudy/blob/master/brains/AI/ow/glm.md)
 - [Kimi](http://github.com/rlaope/estudy/blob/master/brains/AI/ow/kimi.md)
+- [Ergo](http://github.com/rlaope/estudy/blob/master/brains/AI/ergo.md)
 - [LLM 추론 서빙 엔진 SGLang 리서치](http://github.com/rlaope/estudy/blob/master/brains/AI/llm_serving_opt.md)
 - [Agent Long Term Memory System](http://github.com/rlaope/estudy/blob/master/brains/AI/longterm.md)
 - [QWEN 모델 분석](http://github.com/rlaope/estudy/blob/master/brains/AI/ow/qwen_deepdive.md)
