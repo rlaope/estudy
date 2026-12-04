@@ -105,6 +105,16 @@
   "src": "c2a69703bd35131c",
   "usage": 5693
  },
+ "AI/ergo.md": {
+  "at": "2026-12-04T03:37:39Z",
+  "bad": [
+   "코드펜스 26→24"
+  ],
+  "dst": "f51dd6ef32da4b1b",
+  "model": "google/gemini-2.5-flash",
+  "src": "d81fa7e340dba2aa",
+  "usage": 21733
+ },
  "AI/esiv.md": {
   "at": "2026-09-17T10:07:36Z",
   "bad": [],

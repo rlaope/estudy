@@ -971,6 +971,7 @@ Some content might not be helpful to you, but I hope some might become a turning
 - [Qwen](http://github.com/rlaope/estudy/blob/master/brains/AI/ow/qwen.md)
 - [GLM](http://github.com/rlaope/estudy/blob/master/brains/AI/ow/glm.md)
 - [Kimi](http://github.com/rlaope/estudy/blob/master/brains/AI/ow/kimi.md)
+- [Ergo](http://github.com/rlaope/estudy/blob/master/brains/AI/ergo.md)
 - [Mastering the LLM Inference Serving Engine SGLang](http://github.com/rlaope/estudy/blob/master/brains/AI/llm_serving_opt.md)
 - [Long-Term Memory Research](http://github.com/rlaope/estudy/blob/master/brains/AI/longterm.md)
 - [QWEN Model Analysis](http://github.com/rlaope/estudy/blob/master/brains/AI/ow/qwen_deepdive.md)
