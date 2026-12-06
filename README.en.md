@@ -1013,6 +1013,7 @@ Some content might not be helpful to you, but I hope some might become a turning
 - [Routing, Scheduling, Autoscaling, and Multi-LoRA in Model Serving](http://github.com/rlaope/estudy/blob/master/brains/MLOps/serving2.md)
 - [Vera Rubin Analysis](http://github.com/rlaope/estudy/blob/master/brains/MLOps/rubin.md)
 - [Speculative Decoding](http://github.com/rlaope/estudy/blob/master/brains/AI/spedeco.md)
+- [LLM RL Training Infrastructure](http://github.com/rlaope/estudy/blob/master/brains/MLOps/rlinfra.md)
 
 ----
 
