@@ -1014,6 +1014,7 @@
 - [LLM 서빙에서 라우팅, 스케줄링, 오토스케일링, 멀티 LoRA](http://github.com/rlaope/estudy/blob/master/brains/MLOps/serving2.md)
 - [Vera Rubin 분석](http://github.com/rlaope/estudy/blob/master/brains/MLOps/rubin.md)
 - [Speculative Decoding](http://github.com/rlaope/estudy/blob/master/brains/AI/spedeco.md)
+- [LLM RL 학습 인프라](http://github.com/rlaope/estudy/blob/master/brains/MLOps/rlinfra.md)
 
 ----
 
