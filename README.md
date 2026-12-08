@@ -1015,6 +1015,7 @@
 - [Vera Rubin 분석](http://github.com/rlaope/estudy/blob/master/brains/MLOps/rubin.md)
 - [Speculative Decoding](http://github.com/rlaope/estudy/blob/master/brains/AI/spedeco.md)
 - [LLM RL 학습 인프라](http://github.com/rlaope/estudy/blob/master/brains/MLOps/rlinfra.md)
+- [RL Environment와 Verifier 설계](http://github.com/rlaope/estudy/blob/master/brains/MLOps/rl_verify.md)
 
 ----
 
